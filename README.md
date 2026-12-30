@@ -1,5 +1,7 @@
 # Strategia open source dla samorządów i firm
 
+![Urząd i firma stoją na wspólnym fundamencie: otwarty kod, otwarte standardy, kontrola nad danymi, wybór dostawcy](assets/baner.png)
+
 Open source to oprogramowanie, którego kod wolno używać, sprawdzać, zmieniać i rozpowszechniać na warunkach otwartej licencji. Dla urzędu i dla firmy oznacza to przede wszystkim większą swobodę: łatwiej zmienić dostawcę, zdecydować, gdzie są dane, i zaplanować koszty.
 
 ## Dlaczego warto
